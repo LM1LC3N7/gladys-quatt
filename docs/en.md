@@ -31,7 +31,7 @@ network, without any cloud, **read only**:
 > community (home-assistant-quatt). An update of the CiC may change or remove
 > it without notice: the integration then says so in its connection status.
 
-Unofficial integration, not affiliated with Quatt.
+Quatt and its logo are trademarks of Quatt B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Quatt B.V.
 
 ## Configuration
 

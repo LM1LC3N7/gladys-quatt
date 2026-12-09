@@ -51,3 +51,5 @@ as it is.)
 The structure of the app, the handler wiring, the HTTP transport, the retry
 and pause policy follow this integration of the same author (a boiler read
 on the local network), under the Apache License 2.0 of this repository.
+
+Quatt and its logo are trademarks of Quatt B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Quatt B.V.

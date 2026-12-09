@@ -33,7 +33,7 @@ Control ») sur votre réseau, sans cloud, **en lecture seule** :
 > retirer sans prévenir : l'intégration le dit alors dans son état de
 > connexion.
 
-Intégration non officielle, sans lien avec Quatt.
+Quatt et son logo sont des marques de Quatt B.V. Cette intégration est non officielle, sans lien avec Quatt B.V. ni approuvée par Quatt B.V.
 
 ## Configuration
 

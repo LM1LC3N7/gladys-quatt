@@ -142,6 +142,7 @@ up to date at the end of every milestone.
 - **Badges of a device created or updated offline**: published at once
   ("unreachable"); only the states wait for a reading.
 - **Logs**: codes and HTTP statuses only, never the body of an answer.
+- Logo (2026-12-09): official, taken from the header of quatt.io (Quatt Logo.svg); terms (algemene-voorwaarden) have no logo clause; owner Quatt B.V. read in the footer of quatt.io.
 
 ## Ideas (not planned)
 
